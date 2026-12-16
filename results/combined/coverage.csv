@@ -1,0 +1,7 @@
+recording,method,analyzed,events,frames_with_any_event,valid,no_event,registration,weak,diffuse,missing,no_valid_plane,valid_pct,valid_with_multiple_planes
+L08,MIP,706,183,592,511,114,8,27,46,0,0,72.379603,
+L08,Mean,706,76,543,513,163,7,16,7,0,0,72.66289,
+L08,Weighted,706,,701,659,5,0,0,39,0,3,93.342776,639
+L09,MIP,705,184,675,631,30,0,13,31,1,0,89.503546,
+L09,Mean,705,70,535,473,170,0,43,19,1,0,67.092199,
+L09,Weighted,705,,700,676,5,0,0,23,1,1,95.886525,634
