@@ -1,5 +1,0 @@
-{
-  "train_min": 65.156,
-  "epochs": 50,
-  "best": "/content/drive/MyDrive/DL HW/HW5_results/runs/yolo26m_full/weights/best.pt"
-}

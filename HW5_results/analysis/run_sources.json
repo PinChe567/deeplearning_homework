@@ -1,9 +1,0 @@
-{
-  "yolo26n_full": "/content/drive/MyDrive/DL HW/HW5_results/runs/yolo26n_full",
-  "yolo26s_full": "/content/drive/MyDrive/DL HW/HW5_results/runs/yolo26s_full",
-  "yolo26m_full": "/content/drive/MyDrive/DL HW/HW5_results/runs/yolo26m_full",
-  "yolo26n_train25": "/content/drive/MyDrive/DL HW/HW5_results/runs/yolo26n_train25",
-  "yolo26n_train50": "/content/drive/MyDrive/DL HW/HW5_results/runs/yolo26n_train50",
-  "yolo26m_train25": "/content/drive/MyDrive/DL HW/HW5_results/runs/yolo26m_train25",
-  "yolo26m_train50": "/content/drive/MyDrive/DL HW/HW5_results/runs/yolo26m_train50"
-}

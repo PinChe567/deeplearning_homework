@@ -1,4 +1,0 @@
-{
-  "choice": "s",
-  "rule": "within 0.02 of best infected recall, then within 0.02 of best eligible infected AP, then minimum wall latency"
-}
