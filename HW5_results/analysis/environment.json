@@ -1,0 +1,8 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.236",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz"
+}
